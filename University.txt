@@ -1,0 +1,5 @@
+student('1001','Juan Perez',false,69.71115708351135,none).
+student('1002','Ana Gomez',false,135.50279307365417,none).
+student('1003','Carlos Ruiz',false,0,0).
+student('1004','Juan Perez',false,0,0).
+student('1005','Ana Gomez',false,0,0).
